@@ -13,7 +13,7 @@ journal: "MNRAS"
 volume: ""
 publication_ref: "stag2196"
 
-ads_url: "https://ui.adsabs.harvard.edu/search/q=doi%3A10.1093%2Fmnras%2Fstag2196"
+ads_url: "https://scixplorer.org/abs/2026MNRAS.tmp.2022D/abstract"
 arxiv_url: "https://arxiv.org/abs/2611.27551"
 
 categories:
