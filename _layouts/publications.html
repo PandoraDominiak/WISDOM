@@ -18,8 +18,8 @@ layout: default
 
     <div class="wisdom-publications-list">
 
-      {% assign paper_posts = site.posts | where_exp: "post", "post.categories contains 'Paper'" | sort: "date" | reverse %}
-
+      {% assign paper_posts = site.posts | where_exp: "post", "post.categories contains 'Paper'" | sort: "display_order" | reverse %}
+      
       {% for post in paper_posts %}
 
         <article class="wisdom-publication-entry">
