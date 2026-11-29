@@ -5,6 +5,7 @@ title: "WISDOM Project – XXV. Improving the CO-dynamical supermassive black ho
 display_title: "Improving the CO-dynamical supermassive black hole mass measurement in the galaxy NGC 1574 using high spatial resolution ALMA observations"
 
 wisdom_number: "XXV"
+display_order: 28
 authors_short: "Zhang et al."
 authors_full: "Hengyue Zhang, Martin Bureau, Ilaria Ruffa, Timothy A. Davis, Pandora Dominiak, Jacob S. Elford, Federico Lelli, Thomas G. Williams"
 
