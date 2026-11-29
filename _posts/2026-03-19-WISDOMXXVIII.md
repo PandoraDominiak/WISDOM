@@ -18,6 +18,6 @@ Supermassive black hole (SMBH) masses can be measured using molecular gas kinema
 <b>WISDOM Project - XXVIII. Molecular gas measurement of the supermassive black hole mass of the galaxy NGC 1387</b><br>
 Monthly Notices of the Royal Astronomical Society, 548, 1, stag546<br>
 <i>Dominiak, Pandora; Bureau, Martin; Liang, Fu-Heng; Cappellari, Michele; Davis, Timothy A.; Lelli, Federico; Ruffa, Ilaria; Williams, Thomas G.; Zhang, Hengyue</i><br>
-<a href="https://ui.adsabs.harvard.edu/abs/2026MNRAS.548G.546D/abstract">(ADS)</a> / <a href="https://arxiv.org/abs/2603.12945">(arXiv)</a>
+<a href="https://ui.adsabs.harvard.edu/abs/2026MNRAS.548G.546D/abstract">(SciX)</a> / <a href="https://arxiv.org/abs/2603.12945">(arXiv)</a>
 
 <a href="#" onclick="history.go(-1)">(Go Back)</a>
