@@ -5,6 +5,7 @@ title: "WISDOM Project - XXVII. Giant molecular clouds of the lenticular galaxy 
 display_title: "Giant molecular clouds of the lenticular galaxy NGC 1387: similarities with spiral galaxy clouds"
 
 wisdom_number: "XXVII"
+display_order: 30
 authors_short: "Liang et al."
 authors_full: "Fu-Heng Liang, Martin Bureau, Lijie Liu, Pandora Dominiak, Woorak Choi, Timothy A. Davis, Jacob Elford, Jindra Gensior, Anan Lu, Ilaria Ruffa, Selçuk Topal, Thomas G. Williams, Hengyue Zhang"
 
