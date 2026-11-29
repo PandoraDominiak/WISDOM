@@ -5,6 +5,7 @@ title: "WISDOM Project - XXVIII. Molecular gas measurement of the supermassive b
 display_title: "Molecular gas measurement of the supermassive black hole mass of the galaxy NGC 1387"
 
 wisdom_number: "XXVIII"
+display_order: 31
 authors_short: "Dominiak et al."
 authors_full: "Pandora Dominiak, Martin Bureau, Fu-Heng Liang, Michele Cappellari, Timothy A. Davis, Federico Lelli, Ilaria Ruffa, Thomas G. Williams, Hengyue Zhang"
 year: 2026
