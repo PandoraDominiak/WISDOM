@@ -5,6 +5,7 @@ title: "WISDOM Project – XXIII. Star formation efficiencies of eight early-typ
 display_title: "Star formation efficiencies of eight early-type galaxies and bulges observed with SITELLE and ALMA"
 
 wisdom_number: "XXIII"
+display_order: 26
 authors_short: "Lu et al."
 authors_full: "Anan Lu, Daryl Haggard, Martin Bureau, Jindra Gensior, Carmelle Robert, Thomas G. Williams, Fu-Heng Liang, Woorak Choi, Timothy A. Davis, Ilaria Ruffa, Sara Babic, Hope Boyce, Michele Cappellari, Benjamin Cheung, Laurent Drissen, Jacob S. Elford, Thomas Martin, Carter Rhea, Laurie Rousseau-Nepton, Marc Sarzi, Hengyue Zhang"
 
