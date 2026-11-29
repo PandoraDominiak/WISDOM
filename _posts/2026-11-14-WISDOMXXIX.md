@@ -5,6 +5,7 @@ title: "WISDOM Project – XXIX. Catalogue of CO observations of nearby galaxies
 display_title: "Catalogue of CO observations of nearby galaxies and the CO Tully-Fisher relation"
 
 wisdom_number: "XXIX"
+display_order: 32
 authors_short: "Dominiak et al."
 authors_full: "Pandora Dominiak, Martin Bureau, Selçuk Topal, Michele Cappellari, Woorak Choi, Timothy A. Davis, Jindra Gensior, Marie Korsaga, Fu-Heng Liang, Ilaria Ruffa, Jacob Elford, Thomas G. Williams, Hengyue Zhang"
 
