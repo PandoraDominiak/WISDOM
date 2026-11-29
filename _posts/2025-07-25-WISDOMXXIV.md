@@ -5,6 +5,7 @@ title: "WISDOM Project – XXIV. Giant molecular clouds of the spiral galaxy NGC
 display_title: "Giant molecular clouds of the spiral galaxy NGC 5064: high fraction of retrograde rotation"
 
 wisdom_number: "XXIV"
+display_order: 27
 authors_short: "Liu et al."
 authors_full: "Lijie Liu, Fanglin Shu, Martin Bureau, Kyoko Onishi, Timothy A. Davis, Fu-Heng Liang, Woorak Choi, Thomas G. Williams, Anan Lu, Satoru Iguchi"
 
