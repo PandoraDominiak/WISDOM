@@ -5,6 +5,7 @@ title: "WISDOM Project – XXI. Giant molecular clouds in the central region of 
 display_title: "Giant molecular clouds in the central region of the barred spiral galaxy NGC 613: a steep size-linewidth relation"
 
 wisdom_number: "XXI"
+display_order: 24
 authors_short: "Choi et al."
 authors_full: "Woorak Choi, Martin Bureau, Lijie Liu, Michele Cappellari, Timothy A. Davis, Jindra Gensior, Fu-Heng Liang, Anan Lu, Sanghyuk Moon, Ilaria Ruffa, Thomas G. Williams, Aeree Chung"
 
