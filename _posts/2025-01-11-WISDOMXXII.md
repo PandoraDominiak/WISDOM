@@ -5,6 +5,7 @@ title: "WISDOM Project – XXII. A 5 per cent precision CO-dynamical supermassiv
 display_title: "A 5 per cent precision CO-dynamical supermassive black hole mass measurement in the galaxy NGC 383"
 
 wisdom_number: "XXII"
+display_order: 25
 authors_short: "Zhang et al."
 authors_full: "Hengyue Zhang, Martin Bureau, Ilaria Ruffa, Michele Cappellari, Timothy A. Davis, Pandora Dominiak, Jacob S. Elford, Satoru Iguchi, Federico Lelli, Marc Sarzi, Thomas G. Williams"
 
