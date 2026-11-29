@@ -5,6 +5,7 @@ title: "WISDOM Project – XXVI. Cross-checking supermassive black hole mass est
 display_title: "Cross-checking supermassive black hole mass estimates from ALMA CO gas kinematics and SINFONI stellar kinematics in the galaxy NGC 4751"
 
 wisdom_number: "XXVI"
+display_order: 29
 authors_short: "Dominiak et al."
 authors_full: "Pandora Dominiak, Michele Cappellari, Martin Bureau, Timothy A. Davis, Marc Sarzi, Ilaria Ruffa, Satoru Iguchi, Thomas G. Williams, Hengyue Zhang"
 
